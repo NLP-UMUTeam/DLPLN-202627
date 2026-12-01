@@ -1,0 +1,3456 @@
+{
+  "source": "RS_2025.zst",
+  "filters": {
+    "min_comments": 20,
+    "min_post_length": 40,
+    "exclude_over_18": true
+  },
+  "total_submissions": 17999335,
+  "num_subreddits": 492,
+  "subreddits": [
+    {
+      "subreddit": "politics",
+      "submissions": 177599,
+      "eligible_submissions": 56675,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "nba",
+      "submissions": 109934,
+      "eligible_submissions": 41092,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskMenAdvice",
+      "submissions": 87002,
+      "eligible_submissions": 35899,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "relationship_advice",
+      "submissions": 365891,
+      "eligible_submissions": 34150,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "soccer",
+      "submissions": 108591,
+      "eligible_submissions": 28733,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskUK",
+      "submissions": 74859,
+      "eligible_submissions": 25782,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "nfl",
+      "submissions": 57965,
+      "eligible_submissions": 25002,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "unpopularopinion",
+      "submissions": 108881,
+      "eligible_submissions": 24612,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "worldnews",
+      "submissions": 95988,
+      "eligible_submissions": 22953,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "baseball",
+      "submissions": 60636,
+      "eligible_submissions": 22052,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskMen",
+      "submissions": 123775,
+      "eligible_submissions": 19642,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "movies",
+      "submissions": 87067,
+      "eligible_submissions": 19344,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ufc",
+      "submissions": 96635,
+      "eligible_submissions": 19047,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "hockey",
+      "submissions": 48734,
+      "eligible_submissions": 18518,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "golf",
+      "submissions": 74419,
+      "eligible_submissions": 17335,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "europe",
+      "submissions": 87550,
+      "eligible_submissions": 16892,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "dating_advice",
+      "submissions": 182892,
+      "eligible_submissions": 16667,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Parenting",
+      "submissions": 79919,
+      "eligible_submissions": 16330,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "anime",
+      "submissions": 153810,
+      "eligible_submissions": 15807,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "changemyview",
+      "submissions": 38229,
+      "eligible_submissions": 15317,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "personalfinance",
+      "submissions": 108910,
+      "eligible_submissions": 14990,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Marriage",
+      "submissions": 66601,
+      "eligible_submissions": 14864,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "leagueoflegends",
+      "submissions": 100956,
+      "eligible_submissions": 14647,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "canada",
+      "submissions": 57753,
+      "eligible_submissions": 13976,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "gaming",
+      "submissions": 46845,
+      "eligible_submissions": 13953,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "DnD",
+      "submissions": 87233,
+      "eligible_submissions": 13675,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "formula1",
+      "submissions": 57869,
+      "eligible_submissions": 13488,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "unitedkingdom",
+      "submissions": 62829,
+      "eligible_submissions": 13362,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Conservative",
+      "submissions": 111813,
+      "eligible_submissions": 13325,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Cooking",
+      "submissions": 53777,
+      "eligible_submissions": 13219,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "wallstreetbets",
+      "submissions": 125606,
+      "eligible_submissions": 12924,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Eldenring",
+      "submissions": 127307,
+      "eligible_submissions": 12868,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "interestingasfuck",
+      "submissions": 90119,
+      "eligible_submissions": 12727,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "FortNiteBR",
+      "submissions": 157958,
+      "eligible_submissions": 12653,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "MovieSuggestions",
+      "submissions": 45687,
+      "eligible_submissions": 12596,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "argentina",
+      "submissions": 54493,
+      "eligible_submissions": 12444,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "todayilearned",
+      "submissions": 54440,
+      "eligible_submissions": 12421,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ChatGPT",
+      "submissions": 178180,
+      "eligible_submissions": 12396,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Overwatch",
+      "submissions": 86652,
+      "eligible_submissions": 12243,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "horror",
+      "submissions": 54943,
+      "eligible_submissions": 12064,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cats",
+      "submissions": 318391,
+      "eligible_submissions": 12002,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskIndia",
+      "submissions": 66860,
+      "eligible_submissions": 11867,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "autism",
+      "submissions": 97861,
+      "eligible_submissions": 11742,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "BaldursGate3",
+      "submissions": 85799,
+      "eligible_submissions": 11722,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Teachers",
+      "submissions": 57549,
+      "eligible_submissions": 11316,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "france",
+      "submissions": 54031,
+      "eligible_submissions": 11273,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskWomenOver30",
+      "submissions": 34471,
+      "eligible_submissions": 11230,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "OnePiece",
+      "submissions": 99602,
+      "eligible_submissions": 10778,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "buildapc",
+      "submissions": 213609,
+      "eligible_submissions": 10758,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "mildlyinteresting",
+      "submissions": 88389,
+      "eligible_submissions": 10595,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "relationships",
+      "submissions": 194752,
+      "eligible_submissions": 10528,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "TrueOffMyChest",
+      "submissions": 143553,
+      "eligible_submissions": 10519,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "explainlikeimfive",
+      "submissions": 47955,
+      "eligible_submissions": 10511,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "stopdrinking",
+      "submissions": 74732,
+      "eligible_submissions": 10400,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "mexico",
+      "submissions": 75438,
+      "eligible_submissions": 10363,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "tennis",
+      "submissions": 38088,
+      "eligible_submissions": 10110,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PersonalFinanceCanada",
+      "submissions": 55276,
+      "eligible_submissions": 10099,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "television",
+      "submissions": 28278,
+      "eligible_submissions": 10096,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Bitcoin",
+      "submissions": 76208,
+      "eligible_submissions": 9950,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "skyrim",
+      "submissions": 66679,
+      "eligible_submissions": 9857,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "news",
+      "submissions": 132636,
+      "eligible_submissions": 9779,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ClashRoyale",
+      "submissions": 242284,
+      "eligible_submissions": 9667,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ClashOfClans",
+      "submissions": 150422,
+      "eligible_submissions": 9667,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "DotA2",
+      "submissions": 64302,
+      "eligible_submissions": 9420,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Mommit",
+      "submissions": 40932,
+      "eligible_submissions": 9395,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "adhdwomen",
+      "submissions": 63237,
+      "eligible_submissions": 9266,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "suggestmeabook",
+      "submissions": 43903,
+      "eligible_submissions": 9214,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "StardewValley",
+      "submissions": 85405,
+      "eligible_submissions": 9129,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "RandomThoughts",
+      "submissions": 55531,
+      "eligible_submissions": 9033,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ADHD",
+      "submissions": 112706,
+      "eligible_submissions": 8888,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Minecraft",
+      "submissions": 267784,
+      "eligible_submissions": 8881,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "SteamDeck",
+      "submissions": 80193,
+      "eligible_submissions": 8863,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "antiwork",
+      "submissions": 39811,
+      "eligible_submissions": 8781,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "NewParents",
+      "submissions": 65208,
+      "eligible_submissions": 8714,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "travel",
+      "submissions": 215511,
+      "eligible_submissions": 8516,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AutismInWomen",
+      "submissions": 53521,
+      "eligible_submissions": 8446,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "pathofexile",
+      "submissions": 45617,
+      "eligible_submissions": 8366,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "RimWorld",
+      "submissions": 53812,
+      "eligible_submissions": 8140,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "australia",
+      "submissions": 26830,
+      "eligible_submissions": 7935,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "germany",
+      "submissions": 59047,
+      "eligible_submissions": 7841,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "3Dprinting",
+      "submissions": 129358,
+      "eligible_submissions": 7837,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cyberpunkgame",
+      "submissions": 91627,
+      "eligible_submissions": 7775,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Fantasy",
+      "submissions": 30378,
+      "eligible_submissions": 7652,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Cricket",
+      "submissions": 45328,
+      "eligible_submissions": 7558,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "india",
+      "submissions": 150093,
+      "eligible_submissions": 7480,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Music",
+      "submissions": 176431,
+      "eligible_submissions": 7446,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "writing",
+      "submissions": 55033,
+      "eligible_submissions": 7402,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "stocks",
+      "submissions": 46589,
+      "eligible_submissions": 7374,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "nvidia",
+      "submissions": 46540,
+      "eligible_submissions": 7315,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskAnAmerican",
+      "submissions": 18594,
+      "eligible_submissions": 7266,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "factorio",
+      "submissions": 25775,
+      "eligible_submissions": 7140,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "london",
+      "submissions": 48851,
+      "eligible_submissions": 7073,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "LocalLLaMA",
+      "submissions": 43539,
+      "eligible_submissions": 7049,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cycling",
+      "submissions": 33873,
+      "eligible_submissions": 7037,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "offmychest",
+      "submissions": 195173,
+      "eligible_submissions": 6945,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "loseit",
+      "submissions": 56077,
+      "eligible_submissions": 6915,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "BreakUps",
+      "submissions": 178208,
+      "eligible_submissions": 6850,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Games",
+      "submissions": 69748,
+      "eligible_submissions": 6820,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sysadmin",
+      "submissions": 34069,
+      "eligible_submissions": 6807,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "dating",
+      "submissions": 124762,
+      "eligible_submissions": 6787,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ApplyingToCollege",
+      "submissions": 105461,
+      "eligible_submissions": 6779,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "UKPersonalFinance",
+      "submissions": 43206,
+      "eligible_submissions": 6762,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "RealEstate",
+      "submissions": 27518,
+      "eligible_submissions": 6666,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "worldbuilding",
+      "submissions": 37670,
+      "eligible_submissions": 6659,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "jobs",
+      "submissions": 106926,
+      "eligible_submissions": 6572,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Accounting",
+      "submissions": 55737,
+      "eligible_submissions": 6509,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "woodworking",
+      "submissions": 44287,
+      "eligible_submissions": 6509,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "geography",
+      "submissions": 18687,
+      "eligible_submissions": 6474,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "CryptoCurrency",
+      "submissions": 95307,
+      "eligible_submissions": 6461,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Colombia",
+      "submissions": 41502,
+      "eligible_submissions": 6213,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Fire",
+      "submissions": 16860,
+      "eligible_submissions": 6210,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PS5",
+      "submissions": 33481,
+      "eligible_submissions": 5972,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "gardening",
+      "submissions": 131992,
+      "eligible_submissions": 5846,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "VALORANT",
+      "submissions": 67545,
+      "eligible_submissions": 5834,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "investing",
+      "submissions": 35039,
+      "eligible_submissions": 5824,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Aquariums",
+      "submissions": 131941,
+      "eligible_submissions": 5791,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "careerguidance",
+      "submissions": 134697,
+      "eligible_submissions": 5749,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Daytrading",
+      "submissions": 52608,
+      "eligible_submissions": 5518,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "gamedev",
+      "submissions": 38706,
+      "eligible_submissions": 5495,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "CPTSD",
+      "submissions": 73778,
+      "eligible_submissions": 5395,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "FanFiction",
+      "submissions": 31498,
+      "eligible_submissions": 5384,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "nyc",
+      "submissions": 23792,
+      "eligible_submissions": 5307,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Entrepreneur",
+      "submissions": 75376,
+      "eligible_submissions": 5148,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Baking",
+      "submissions": 60132,
+      "eligible_submissions": 5095,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "smallbusiness",
+      "submissions": 74300,
+      "eligible_submissions": 5084,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "asklatinamerica",
+      "submissions": 9091,
+      "eligible_submissions": 5037,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cscareerquestions",
+      "submissions": 26391,
+      "eligible_submissions": 5011,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AnalogCommunity",
+      "submissions": 36641,
+      "eligible_submissions": 4921,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "StableDiffusion",
+      "submissions": 38842,
+      "eligible_submissions": 4829,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "knitting",
+      "submissions": 34698,
+      "eligible_submissions": 4575,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "homelab",
+      "submissions": 37348,
+      "eligible_submissions": 4537,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "SaaS",
+      "submissions": 96087,
+      "eligible_submissions": 4494,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskCanada",
+      "submissions": 14020,
+      "eligible_submissions": 4443,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "pcgaming",
+      "submissions": 50659,
+      "eligible_submissions": 4430,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "dogs",
+      "submissions": 55052,
+      "eligible_submissions": 4414,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "DIY",
+      "submissions": 83730,
+      "eligible_submissions": 4345,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "NintendoSwitch",
+      "submissions": 46395,
+      "eligible_submissions": 4277,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "democrats",
+      "submissions": 23278,
+      "eligible_submissions": 4187,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "houseplants",
+      "submissions": 104748,
+      "eligible_submissions": 4172,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "OpenAI",
+      "submissions": 52871,
+      "eligible_submissions": 4031,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "CreditCards",
+      "submissions": 43327,
+      "eligible_submissions": 3911,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "science",
+      "submissions": 19508,
+      "eligible_submissions": 3837,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Terraria",
+      "submissions": 42117,
+      "eligible_submissions": 3821,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "webdev",
+      "submissions": 63607,
+      "eligible_submissions": 3711,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskWomen",
+      "submissions": 86625,
+      "eligible_submissions": 3693,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "premed",
+      "submissions": 43915,
+      "eligible_submissions": 3687,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "snowboarding",
+      "submissions": 19581,
+      "eligible_submissions": 3682,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "roblox",
+      "submissions": 132246,
+      "eligible_submissions": 3656,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "GTA",
+      "submissions": 54482,
+      "eligible_submissions": 3645,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sewing",
+      "submissions": 48874,
+      "eligible_submissions": 3629,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "selfimprovement",
+      "submissions": 24997,
+      "eligible_submissions": 3600,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "tax",
+      "submissions": 52287,
+      "eligible_submissions": 3588,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "godot",
+      "submissions": 43002,
+      "eligible_submissions": 3519,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Buddhism",
+      "submissions": 18445,
+      "eligible_submissions": 3502,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Pets",
+      "submissions": 24458,
+      "eligible_submissions": 3486,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "manga",
+      "submissions": 87060,
+      "eligible_submissions": 3412,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "CryptoMarkets",
+      "submissions": 36470,
+      "eligible_submissions": 3343,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "IndieDev",
+      "submissions": 61538,
+      "eligible_submissions": 3325,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "space",
+      "submissions": 18799,
+      "eligible_submissions": 3300,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "linux",
+      "submissions": 24131,
+      "eligible_submissions": 3287,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Anxiety",
+      "submissions": 88234,
+      "eligible_submissions": 3247,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "BPD",
+      "submissions": 71637,
+      "eligible_submissions": 3190,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "lawschooladmissions",
+      "submissions": 55115,
+      "eligible_submissions": 3124,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "socialskills",
+      "submissions": 40620,
+      "eligible_submissions": 3116,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "blender",
+      "submissions": 83770,
+      "eligible_submissions": 3065,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "photography",
+      "submissions": 26539,
+      "eligible_submissions": 3051,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "attackontitan",
+      "submissions": 19562,
+      "eligible_submissions": 2994,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "books",
+      "submissions": 70185,
+      "eligible_submissions": 2986,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "linuxquestions",
+      "submissions": 20820,
+      "eligible_submissions": 2983,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cybersecurity",
+      "submissions": 43572,
+      "eligible_submissions": 2982,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "pennystocks",
+      "submissions": 27176,
+      "eligible_submissions": 2974,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "bipolar",
+      "submissions": 42433,
+      "eligible_submissions": 2891,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "wine",
+      "submissions": 18787,
+      "eligible_submissions": 2884,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "learnprogramming",
+      "submissions": 34909,
+      "eligible_submissions": 2867,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "SeriousConversation",
+      "submissions": 9043,
+      "eligible_submissions": 2861,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "malefashionadvice",
+      "submissions": 15689,
+      "eligible_submissions": 2800,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "fashion",
+      "submissions": 33014,
+      "eligible_submissions": 2703,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "techsupport",
+      "submissions": 173172,
+      "eligible_submissions": 2686,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "lonely",
+      "submissions": 65896,
+      "eligible_submissions": 2676,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "privacy",
+      "submissions": 17005,
+      "eligible_submissions": 2676,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "dataisbeautiful",
+      "submissions": 14130,
+      "eligible_submissions": 2666,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "digitalnomad",
+      "submissions": 12354,
+      "eligible_submissions": 2650,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "options",
+      "submissions": 18527,
+      "eligible_submissions": 2646,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PhD",
+      "submissions": 19457,
+      "eligible_submissions": 2622,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "classicalmusic",
+      "submissions": 17400,
+      "eligible_submissions": 2616,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "audioengineering",
+      "submissions": 19107,
+      "eligible_submissions": 2611,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "SuicideWatch",
+      "submissions": 172845,
+      "eligible_submissions": 2596,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "SkincareAddiction",
+      "submissions": 199441,
+      "eligible_submissions": 2591,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "camping",
+      "submissions": 15841,
+      "eligible_submissions": 2585,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "depression",
+      "submissions": 138035,
+      "eligible_submissions": 2577,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Filmmakers",
+      "submissions": 29141,
+      "eligible_submissions": 2571,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "tea",
+      "submissions": 19968,
+      "eligible_submissions": 2540,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cocktails",
+      "submissions": 15363,
+      "eligible_submissions": 2390,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskDocs",
+      "submissions": 259184,
+      "eligible_submissions": 2312,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "geopolitics",
+      "submissions": 9447,
+      "eligible_submissions": 2270,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "WorkReform",
+      "submissions": 8845,
+      "eligible_submissions": 2266,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "EngineeringStudents",
+      "submissions": 29702,
+      "eligible_submissions": 2258,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "GriefSupport",
+      "submissions": 37147,
+      "eligible_submissions": 2234,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "mentalhealth",
+      "submissions": 137455,
+      "eligible_submissions": 2152,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Screenwriting",
+      "submissions": 14866,
+      "eligible_submissions": 2150,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskHistorians",
+      "submissions": 48894,
+      "eligible_submissions": 2148,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "remotework",
+      "submissions": 24983,
+      "eligible_submissions": 2141,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "MechanicalKeyboards",
+      "submissions": 34684,
+      "eligible_submissions": 2128,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "food",
+      "submissions": 62672,
+      "eligible_submissions": 2088,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "nutrition",
+      "submissions": 16473,
+      "eligible_submissions": 2085,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "chemistry",
+      "submissions": 19701,
+      "eligible_submissions": 2071,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Jazz",
+      "submissions": 15674,
+      "eligible_submissions": 2069,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "musictheory",
+      "submissions": 12329,
+      "eligible_submissions": 2058,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "solana",
+      "submissions": 30943,
+      "eligible_submissions": 2050,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Needafriend",
+      "submissions": 169374,
+      "eligible_submissions": 2033,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Meditation",
+      "submissions": 15519,
+      "eligible_submissions": 2012,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "startups",
+      "submissions": 30941,
+      "eligible_submissions": 1994,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Physics",
+      "submissions": 17929,
+      "eligible_submissions": 1985,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "solar",
+      "submissions": 12631,
+      "eligible_submissions": 1947,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "productivity",
+      "submissions": 27651,
+      "eligible_submissions": 1944,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "MBA",
+      "submissions": 26458,
+      "eligible_submissions": 1920,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskEurope",
+      "submissions": 11503,
+      "eligible_submissions": 1906,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "hiking",
+      "submissions": 22117,
+      "eligible_submissions": 1868,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "GYM",
+      "submissions": 30885,
+      "eligible_submissions": 1821,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskAcademia",
+      "submissions": 15698,
+      "eligible_submissions": 1811,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "biology",
+      "submissions": 14472,
+      "eligible_submissions": 1791,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "SEO",
+      "submissions": 36665,
+      "eligible_submissions": 1776,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "surfing",
+      "submissions": 11247,
+      "eligible_submissions": 1775,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "yoga",
+      "submissions": 10378,
+      "eligible_submissions": 1752,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "VanLife",
+      "submissions": 10092,
+      "eligible_submissions": 1713,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "gradadmissions",
+      "submissions": 43500,
+      "eligible_submissions": 1707,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "realestateinvesting",
+      "submissions": 13455,
+      "eligible_submissions": 1697,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Showerthoughts",
+      "submissions": 70106,
+      "eligible_submissions": 1677,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cinematography",
+      "submissions": 12372,
+      "eligible_submissions": 1668,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "drawing",
+      "submissions": 66606,
+      "eligible_submissions": 1656,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "solotravel",
+      "submissions": 29494,
+      "eligible_submissions": 1635,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "dataengineering",
+      "submissions": 15604,
+      "eligible_submissions": 1626,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "OCD",
+      "submissions": 65204,
+      "eligible_submissions": 1623,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "crossfit",
+      "submissions": 6694,
+      "eligible_submissions": 1617,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskCulinary",
+      "submissions": 11290,
+      "eligible_submissions": 1596,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "backpacking",
+      "submissions": 13748,
+      "eligible_submissions": 1581,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "bodyweightfitness",
+      "submissions": 13756,
+      "eligible_submissions": 1566,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "excel",
+      "submissions": 29902,
+      "eligible_submissions": 1558,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "UXDesign",
+      "submissions": 10405,
+      "eligible_submissions": 1522,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ObsidianMD",
+      "submissions": 15713,
+      "eligible_submissions": 1509,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "programming",
+      "submissions": 24181,
+      "eligible_submissions": 1455,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "math",
+      "submissions": 26389,
+      "eligible_submissions": 1424,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "devops",
+      "submissions": 14491,
+      "eligible_submissions": 1424,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "learnpython",
+      "submissions": 15118,
+      "eligible_submissions": 1393,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "writingadvice",
+      "submissions": 20503,
+      "eligible_submissions": 1373,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ProductManagement",
+      "submissions": 9960,
+      "eligible_submissions": 1332,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "skateboarding",
+      "submissions": 15593,
+      "eligible_submissions": 1264,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "WeAreTheMusicMakers",
+      "submissions": 17717,
+      "eligible_submissions": 1262,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "marketing",
+      "submissions": 28571,
+      "eligible_submissions": 1245,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "simpleliving",
+      "submissions": 6109,
+      "eligible_submissions": 1231,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "climate",
+      "submissions": 14589,
+      "eligible_submissions": 1229,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sidehustle",
+      "submissions": 12301,
+      "eligible_submissions": 1217,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "edmproduction",
+      "submissions": 6587,
+      "eligible_submissions": 1209,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "psychology",
+      "submissions": 11557,
+      "eligible_submissions": 1206,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "embedded",
+      "submissions": 9860,
+      "eligible_submissions": 1195,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "running",
+      "submissions": 35952,
+      "eligible_submissions": 1169,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "japan",
+      "submissions": 14869,
+      "eligible_submissions": 1149,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Homebrewing",
+      "submissions": 6363,
+      "eligible_submissions": 1137,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "humanresources",
+      "submissions": 20239,
+      "eligible_submissions": 1116,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "askphilosophy",
+      "submissions": 23733,
+      "eligible_submissions": 1110,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "mycology",
+      "submissions": 32047,
+      "eligible_submissions": 1100,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "financialindependence",
+      "submissions": 11331,
+      "eligible_submissions": 1098,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "literature",
+      "submissions": 7522,
+      "eligible_submissions": 1094,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "animation",
+      "submissions": 35925,
+      "eligible_submissions": 1061,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "climatechange",
+      "submissions": 5959,
+      "eligible_submissions": 1052,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "TrueFilm",
+      "submissions": 4768,
+      "eligible_submissions": 1042,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "minimalism",
+      "submissions": 3431,
+      "eligible_submissions": 1020,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "GradSchool",
+      "submissions": 16816,
+      "eligible_submissions": 1009,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PoliticalDiscussion",
+      "submissions": 14342,
+      "eligible_submissions": 1004,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sciencefiction",
+      "submissions": 6198,
+      "eligible_submissions": 994,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "arduino",
+      "submissions": 14653,
+      "eligible_submissions": 980,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "neurodiversity",
+      "submissions": 9033,
+      "eligible_submissions": 947,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "consulting",
+      "submissions": 12038,
+      "eligible_submissions": 926,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "neovim",
+      "submissions": 9832,
+      "eligible_submissions": 923,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Theatre",
+      "submissions": 6432,
+      "eligible_submissions": 923,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Stoicism",
+      "submissions": 6785,
+      "eligible_submissions": 886,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "aiArt",
+      "submissions": 61685,
+      "eligible_submissions": 885,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PowerBI",
+      "submissions": 12781,
+      "eligible_submissions": 870,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "podcasting",
+      "submissions": 8655,
+      "eligible_submissions": 862,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "vfx",
+      "submissions": 5313,
+      "eligible_submissions": 858,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "publichealth",
+      "submissions": 6356,
+      "eligible_submissions": 841,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "askdentists",
+      "submissions": 93957,
+      "eligible_submissions": 838,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "evolution",
+      "submissions": 3059,
+      "eligible_submissions": 838,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "StandUpComedy",
+      "submissions": 18541,
+      "eligible_submissions": 825,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "recruiting",
+      "submissions": 8972,
+      "eligible_submissions": 817,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "learnmachinelearning",
+      "submissions": 19022,
+      "eligible_submissions": 808,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Python",
+      "submissions": 14360,
+      "eligible_submissions": 799,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "characterdesign",
+      "submissions": 15624,
+      "eligible_submissions": 790,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "aws",
+      "submissions": 11376,
+      "eligible_submissions": 787,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "DigitalArt",
+      "submissions": 71080,
+      "eligible_submissions": 786,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "medschool",
+      "submissions": 6381,
+      "eligible_submissions": 786,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "blenderhelp",
+      "submissions": 41607,
+      "eligible_submissions": 784,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "MealPrepSunday",
+      "submissions": 7181,
+      "eligible_submissions": 782,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sleep",
+      "submissions": 21335,
+      "eligible_submissions": 776,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "reactjs",
+      "submissions": 9667,
+      "eligible_submissions": 775,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Journalism",
+      "submissions": 8053,
+      "eligible_submissions": 771,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Astronomy",
+      "submissions": 9610,
+      "eligible_submissions": 755,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "WritingPrompts",
+      "submissions": 33609,
+      "eligible_submissions": 749,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "femalefashionadvice",
+      "submissions": 16704,
+      "eligible_submissions": 744,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "education",
+      "submissions": 12373,
+      "eligible_submissions": 725,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "therapy",
+      "submissions": 22187,
+      "eligible_submissions": 724,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "askscience",
+      "submissions": 134142,
+      "eligible_submissions": 716,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "batteries",
+      "submissions": 9252,
+      "eligible_submissions": 710,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Hydroponics",
+      "submissions": 6085,
+      "eligible_submissions": 705,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "3Dmodeling",
+      "submissions": 22816,
+      "eligible_submissions": 693,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "pilates",
+      "submissions": 5351,
+      "eligible_submissions": 693,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "GetMotivated",
+      "submissions": 19404,
+      "eligible_submissions": 687,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "kubernetes",
+      "submissions": 5872,
+      "eligible_submissions": 650,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "academia",
+      "submissions": 7045,
+      "eligible_submissions": 649,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Poetry",
+      "submissions": 29957,
+      "eligible_submissions": 646,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "SpaceXLounge",
+      "submissions": 2316,
+      "eligible_submissions": 643,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "robotics",
+      "submissions": 10184,
+      "eligible_submissions": 641,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ethereum",
+      "submissions": 5819,
+      "eligible_submissions": 634,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "advertising",
+      "submissions": 8945,
+      "eligible_submissions": 633,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "TrueAskReddit",
+      "submissions": 3696,
+      "eligible_submissions": 628,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Blogging",
+      "submissions": 6895,
+      "eligible_submissions": 611,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "midjourney",
+      "submissions": 24402,
+      "eligible_submissions": 606,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "projectmanagement",
+      "submissions": 4117,
+      "eligible_submissions": 597,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "MachineLearning",
+      "submissions": 27632,
+      "eligible_submissions": 593,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Fitness",
+      "submissions": 24376,
+      "eligible_submissions": 578,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Art",
+      "submissions": 47930,
+      "eligible_submissions": 562,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "urbanplanning",
+      "submissions": 2636,
+      "eligible_submissions": 552,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "weather",
+      "submissions": 7139,
+      "eligible_submissions": 546,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "datascience",
+      "submissions": 3245,
+      "eligible_submissions": 541,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Notion",
+      "submissions": 17462,
+      "eligible_submissions": 535,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Leadership",
+      "submissions": 1917,
+      "eligible_submissions": 535,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Permaculture",
+      "submissions": 2963,
+      "eligible_submissions": 531,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PromptEngineering",
+      "submissions": 8103,
+      "eligible_submissions": 529,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "SQL",
+      "submissions": 4047,
+      "eligible_submissions": 522,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "mystery",
+      "submissions": 4890,
+      "eligible_submissions": 519,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "nuclear",
+      "submissions": 2699,
+      "eligible_submissions": 515,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "quantfinance",
+      "submissions": 6850,
+      "eligible_submissions": 513,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "powerlifting",
+      "submissions": 3725,
+      "eligible_submissions": 513,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "spain",
+      "submissions": 13043,
+      "eligible_submissions": 503,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "philosophy",
+      "submissions": 18927,
+      "eligible_submissions": 501,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Coffee",
+      "submissions": 18203,
+      "eligible_submissions": 490,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "analytics",
+      "submissions": 6180,
+      "eligible_submissions": 464,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "automation",
+      "submissions": 9791,
+      "eligible_submissions": 425,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Ethics",
+      "submissions": 1861,
+      "eligible_submissions": 412,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "climbing",
+      "submissions": 1996,
+      "eligible_submissions": 409,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AZURE",
+      "submissions": 9463,
+      "eligible_submissions": 405,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "CriticalTheory",
+      "submissions": 3384,
+      "eligible_submissions": 392,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cosplay",
+      "submissions": 25427,
+      "eligible_submissions": 376,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "agile",
+      "submissions": 1732,
+      "eligible_submissions": 374,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "confidence",
+      "submissions": 3629,
+      "eligible_submissions": 373,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sociology",
+      "submissions": 3627,
+      "eligible_submissions": 365,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "opensource",
+      "submissions": 14438,
+      "eligible_submissions": 356,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "astrophysics",
+      "submissions": 2551,
+      "eligible_submissions": 347,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Illustration",
+      "submissions": 27355,
+      "eligible_submissions": 345,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "friendship",
+      "submissions": 30643,
+      "eligible_submissions": 331,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Documentaries",
+      "submissions": 5986,
+      "eligible_submissions": 322,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Mindfulness",
+      "submissions": 5915,
+      "eligible_submissions": 312,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Substack",
+      "submissions": 5736,
+      "eligible_submissions": 312,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Frontend",
+      "submissions": 7987,
+      "eligible_submissions": 284,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "YouTubeCreators",
+      "submissions": 13970,
+      "eligible_submissions": 264,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "bioinformatics",
+      "submissions": 6439,
+      "eligible_submissions": 262,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "meteorology",
+      "submissions": 3974,
+      "eligible_submissions": 242,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cosmology",
+      "submissions": 2344,
+      "eligible_submissions": 237,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "computervision",
+      "submissions": 6041,
+      "eligible_submissions": 227,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ecology",
+      "submissions": 2367,
+      "eligible_submissions": 224,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "typography",
+      "submissions": 2842,
+      "eligible_submissions": 223,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Resume",
+      "submissions": 9374,
+      "eligible_submissions": 212,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "javascript",
+      "submissions": 7709,
+      "eligible_submissions": 211,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "FanTheories",
+      "submissions": 3257,
+      "eligible_submissions": 203,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "UXResearch",
+      "submissions": 2918,
+      "eligible_submissions": 203,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "itookapicture",
+      "submissions": 51802,
+      "eligible_submissions": 202,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "motorsports",
+      "submissions": 2770,
+      "eligible_submissions": 202,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "statistics",
+      "submissions": 6285,
+      "eligible_submissions": 188,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "RenewableEnergy",
+      "submissions": 1891,
+      "eligible_submissions": 166,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sre",
+      "submissions": 1542,
+      "eligible_submissions": 160,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "botany",
+      "submissions": 2875,
+      "eligible_submissions": 156,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PhilosophyofScience",
+      "submissions": 934,
+      "eligible_submissions": 149,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "commandline",
+      "submissions": 2909,
+      "eligible_submissions": 148,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "publishing",
+      "submissions": 3409,
+      "eligible_submissions": 142,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "googlecloud",
+      "submissions": 4329,
+      "eligible_submissions": 137,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "conservation",
+      "submissions": 2440,
+      "eligible_submissions": 136,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Pentesting",
+      "submissions": 1890,
+      "eligible_submissions": 129,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "astrophotography",
+      "submissions": 13700,
+      "eligible_submissions": 121,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "GrowthHacking",
+      "submissions": 7648,
+      "eligible_submissions": 121,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PostgreSQL",
+      "submissions": 1757,
+      "eligible_submissions": 118,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "vim",
+      "submissions": 1298,
+      "eligible_submissions": 117,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PublicSpeaking",
+      "submissions": 7947,
+      "eligible_submissions": 113,
+      "first_date": "2025-01-01",
+      "last_date": "2025-09-11"
+    },
+    {
+      "subreddit": "spaceflight",
+      "submissions": 1174,
+      "eligible_submissions": 112,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "conceptart",
+      "submissions": 6213,
+      "eligible_submissions": 107,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Horticulture",
+      "submissions": 1884,
+      "eligible_submissions": 104,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "venturecapital",
+      "submissions": 3410,
+      "eligible_submissions": 103,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "bash",
+      "submissions": 1187,
+      "eligible_submissions": 98,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "deeplearning",
+      "submissions": 5378,
+      "eligible_submissions": 97,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "longevity",
+      "submissions": 1801,
+      "eligible_submissions": 97,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Dogtraining",
+      "submissions": 15550,
+      "eligible_submissions": 94,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "HistoricalFiction",
+      "submissions": 910,
+      "eligible_submissions": 94,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "QuantumComputing",
+      "submissions": 2596,
+      "eligible_submissions": 93,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "UI_Design",
+      "submissions": 6267,
+      "eligible_submissions": 86,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sustainability",
+      "submissions": 5841,
+      "eligible_submissions": 85,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "freelance",
+      "submissions": 25995,
+      "eligible_submissions": 84,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Backend",
+      "submissions": 2129,
+      "eligible_submissions": 83,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "accessibility",
+      "submissions": 1778,
+      "eligible_submissions": 82,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AskPsychiatry",
+      "submissions": 9797,
+      "eligible_submissions": 80,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "PublicPolicy",
+      "submissions": 2305,
+      "eligible_submissions": 80,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "branding",
+      "submissions": 3478,
+      "eligible_submissions": 67,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "OSINT",
+      "submissions": 4520,
+      "eligible_submissions": 66,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "marinebiology",
+      "submissions": 3082,
+      "eligible_submissions": 65,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "reinforcementlearning",
+      "submissions": 2191,
+      "eligible_submissions": 64,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "tableau",
+      "submissions": 1862,
+      "eligible_submissions": 64,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "selfpublishing",
+      "submissions": 2550,
+      "eligible_submissions": 59,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "research",
+      "submissions": 5509,
+      "eligible_submissions": 49,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "digitalforensics",
+      "submissions": 939,
+      "eligible_submissions": 49,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "NeutralPolitics",
+      "submissions": 1744,
+      "eligible_submissions": 47,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "NoteTaking",
+      "submissions": 1353,
+      "eligible_submissions": 38,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cognitivescience",
+      "submissions": 977,
+      "eligible_submissions": 38,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Zettelkasten",
+      "submissions": 421,
+      "eligible_submissions": 36,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "netsec",
+      "submissions": 2797,
+      "eligible_submissions": 31,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "foss",
+      "submissions": 1028,
+      "eligible_submissions": 30,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AngelInvesting",
+      "submissions": 1504,
+      "eligible_submissions": 27,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "econometrics",
+      "submissions": 1119,
+      "eligible_submissions": 27,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "GameArt",
+      "submissions": 2217,
+      "eligible_submissions": 26,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "devsecops",
+      "submissions": 670,
+      "eligible_submissions": 22,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "algorithmictrading",
+      "submissions": 1227,
+      "eligible_submissions": 21,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "QuantifiedSelf",
+      "submissions": 729,
+      "eligible_submissions": 21,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Biohacking",
+      "submissions": 1264,
+      "eligible_submissions": 20,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "epidemiology",
+      "submissions": 820,
+      "eligible_submissions": 14,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "NLP",
+      "submissions": 454,
+      "eligible_submissions": 14,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Sketching",
+      "submissions": 2902,
+      "eligible_submissions": 13,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "mlops",
+      "submissions": 1212,
+      "eligible_submissions": 13,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "IOT",
+      "submissions": 945,
+      "eligible_submissions": 12,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "GAMETHEORY",
+      "submissions": 611,
+      "eligible_submissions": 12,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "CRISPR",
+      "submissions": 293,
+      "eligible_submissions": 11,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-29"
+    },
+    {
+      "subreddit": "ContentMarketing",
+      "submissions": 2355,
+      "eligible_submissions": 9,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "visualization",
+      "submissions": 1261,
+      "eligible_submissions": 9,
+      "first_date": "2025-01-04",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ethicalhacking",
+      "submissions": 2368,
+      "eligible_submissions": 7,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "OperationsResearch",
+      "submissions": 394,
+      "eligible_submissions": 7,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-29"
+    },
+    {
+      "subreddit": "BookRecommendations",
+      "submissions": 5075,
+      "eligible_submissions": 6,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "ReverseEngineering",
+      "submissions": 1242,
+      "eligible_submissions": 6,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Wildlife",
+      "submissions": 982,
+      "eligible_submissions": 6,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "DesignSystems",
+      "submissions": 401,
+      "eligible_submissions": 5,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "AutonomousVehicles",
+      "submissions": 243,
+      "eligible_submissions": 5,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "contentcreation",
+      "submissions": 1846,
+      "eligible_submissions": 4,
+      "first_date": "2025-01-04",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "microservices",
+      "submissions": 429,
+      "eligible_submissions": 4,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-28"
+    },
+    {
+      "subreddit": "EnergyStorage",
+      "submissions": 396,
+      "eligible_submissions": 4,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "climatepolicy",
+      "submissions": 380,
+      "eligible_submissions": 4,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "creativewriting",
+      "submissions": 7339,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "editing",
+      "submissions": 4920,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "cloudcomputing",
+      "submissions": 1517,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "motiongraphics",
+      "submissions": 861,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "MalwareAnalysis",
+      "submissions": 525,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "genomics",
+      "submissions": 427,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "oceanography",
+      "submissions": 349,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-29"
+    },
+    {
+      "subreddit": "MaterialsScience",
+      "submissions": 337,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-01",
+      "last_date": "2025-06-23"
+    },
+    {
+      "subreddit": "graphql",
+      "submissions": 327,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Probability",
+      "submissions": 225,
+      "eligible_submissions": 3,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-29"
+    },
+    {
+      "subreddit": "negotiation",
+      "submissions": 255,
+      "eligible_submissions": 2,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-28"
+    },
+    {
+      "subreddit": "positivepsychology",
+      "submissions": 141,
+      "eligible_submissions": 2,
+      "first_date": "2025-01-05",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "passiveincome",
+      "submissions": 2565,
+      "eligible_submissions": 1,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "newsletter",
+      "submissions": 999,
+      "eligible_submissions": 1,
+      "first_date": "2025-01-01",
+      "last_date": "2025-06-12"
+    },
+    {
+      "subreddit": "humanrights",
+      "submissions": 928,
+      "eligible_submissions": 1,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "sustainableFinance",
+      "submissions": 329,
+      "eligible_submissions": 1,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "TimeManagement",
+      "submissions": 322,
+      "eligible_submissions": 1,
+      "first_date": "2025-01-02",
+      "last_date": "2025-05-26"
+    },
+    {
+      "subreddit": "secondbrain",
+      "submissions": 100,
+      "eligible_submissions": 1,
+      "first_date": "2025-01-07",
+      "last_date": "2025-12-29"
+    },
+    {
+      "subreddit": "neuroscience",
+      "submissions": 2982,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "demography",
+      "submissions": 309,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "globalhealth",
+      "submissions": 301,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-04",
+      "last_date": "2025-12-28"
+    },
+    {
+      "subreddit": "management",
+      "submissions": 235,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "TeleMedicine",
+      "submissions": 199,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-27"
+    },
+    {
+      "subreddit": "INTELLECTUALPROPERTY",
+      "submissions": 177,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-29"
+    },
+    {
+      "subreddit": "focus",
+      "submissions": 157,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-11",
+      "last_date": "2025-05-29"
+    },
+    {
+      "subreddit": "Biomechanics",
+      "submissions": 150,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "civictech",
+      "submissions": 142,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-29"
+    },
+    {
+      "subreddit": "MediaCriticism",
+      "submissions": 138,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-08",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "CreatorEconomy",
+      "submissions": 120,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "DesignThinking",
+      "submissions": 114,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-10",
+      "last_date": "2025-12-20"
+    },
+    {
+      "subreddit": "portfoliomanagement",
+      "submissions": 111,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-18"
+    },
+    {
+      "subreddit": "urbanfarming",
+      "submissions": 111,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-17"
+    },
+    {
+      "subreddit": "DecisionTheory",
+      "submissions": 96,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-04",
+      "last_date": "2025-12-29"
+    },
+    {
+      "subreddit": "CausalInference",
+      "submissions": 85,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-14"
+    },
+    {
+      "subreddit": "recommendersystems",
+      "submissions": 73,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-14",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "Renewables",
+      "submissions": 73,
+      "eligible_submissions": 0,
+      "first_date": "2025-02-26",
+      "last_date": "2025-10-06"
+    },
+    {
+      "subreddit": "migration",
+      "submissions": 70,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-21"
+    },
+    {
+      "subreddit": "govtech",
+      "submissions": 68,
+      "eligible_submissions": 0,
+      "first_date": "2025-02-04",
+      "last_date": "2025-12-30"
+    },
+    {
+      "subreddit": "GigEconomy",
+      "submissions": 42,
+      "eligible_submissions": 0,
+      "first_date": "2025-08-29",
+      "last_date": "2025-12-31"
+    },
+    {
+      "subreddit": "forecasting",
+      "submissions": 38,
+      "eligible_submissions": 0,
+      "first_date": "2025-05-23",
+      "last_date": "2025-12-28"
+    },
+    {
+      "subreddit": "behavioralfinance",
+      "submissions": 31,
+      "eligible_submissions": 0,
+      "first_date": "2025-02-23",
+      "last_date": "2025-11-19"
+    },
+    {
+      "subreddit": "nosql",
+      "submissions": 31,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-13"
+    },
+    {
+      "subreddit": "GenderStudies",
+      "submissions": 23,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-12"
+    },
+    {
+      "subreddit": "gamestudies",
+      "submissions": 21,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-05",
+      "last_date": "2025-12-19"
+    },
+    {
+      "subreddit": "pkm",
+      "submissions": 16,
+      "eligible_submissions": 0,
+      "first_date": "2025-10-23",
+      "last_date": "2025-12-28"
+    },
+    {
+      "subreddit": "nanotechnology",
+      "submissions": 14,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-04",
+      "last_date": "2025-12-14"
+    },
+    {
+      "subreddit": "privacylaw",
+      "submissions": 12,
+      "eligible_submissions": 0,
+      "first_date": "2025-02-04",
+      "last_date": "2025-11-16"
+    },
+    {
+      "subreddit": "mediastudies",
+      "submissions": 11,
+      "eligible_submissions": 0,
+      "first_date": "2025-03-25",
+      "last_date": "2025-08-14"
+    },
+    {
+      "subreddit": "bayesian",
+      "submissions": 8,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-09",
+      "last_date": "2025-09-02"
+    },
+    {
+      "subreddit": "financialmodeling",
+      "submissions": 6,
+      "eligible_submissions": 0,
+      "first_date": "2025-10-28",
+      "last_date": "2025-11-13"
+    },
+    {
+      "subreddit": "AIethics",
+      "submissions": 2,
+      "eligible_submissions": 0,
+      "first_date": "2025-05-20",
+      "last_date": "2025-10-29"
+    },
+    {
+      "subreddit": "behaviorchange",
+      "submissions": 2,
+      "eligible_submissions": 0,
+      "first_date": "2025-01-16",
+      "last_date": "2025-06-22"
+    }
+  ]
+}

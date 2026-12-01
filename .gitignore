@@ -4,6 +4,20 @@ slurm-*.out
 *.log
 .ipynb_checkpoints/
 
+# ----------------------------
+# Virtual environments
+# ----------------------------
+.venv/
+
+# ----------------------------
+# Dumps
+# ----------------------------
+*.zst
+examples/reddit_dump/data/
+examples/reddit_dump/corpus/
+
+
+
 .hf/
 .cache/
 .torch/

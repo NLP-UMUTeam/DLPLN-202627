@@ -1,0 +1,14 @@
+{
+  "science": {
+    "eligible_submissions": 16156,
+    "selected_submissions": 50,
+    "comments": 215,
+    "posts_without_comments": 1
+  },
+  "technology": {
+    "eligible_submissions": 0,
+    "selected_submissions": 0,
+    "comments": 0,
+    "posts_without_comments": 0
+  }
+}
