@@ -65,3 +65,4 @@ data/
 
 # Others
 praw-reddit-pepe.py
+examples/reddit_dump/comments_sample.sqlite3
